@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню Бабушки</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            background-color: #fff5e6;
+            margin: 0;
+            padding: 20px;
+            background-image: url('https://img.freepik.com/free-photo/vintage-grunge-paper-background_1048-10911.jpg');
+            background-size: cover;
+        }
+        .header {
+            text-align: center;
+            color: #5c3a21;
+            margin-bottom: 30px;
+        }
+        .menu-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: rgba(255, 253, 245, 0.9);
+            padding: 30px;
+            border-radius: 5px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            border: 1px solid #d4a76a;
+        }
+        .menu-category {
+            margin-bottom: 30px;
+        }
+        .category-title {
+            color: #5c3a21;
+            border-bottom: 2px solid #d4a76a;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            padding: 8px;
+            border-bottom: 1px dotted #d4a76a;
+        }
+        .item-name {
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        .checkbox-container {
+            position: relative;
+            cursor: pointer;
+        }
+        .checkbox-container input {
+            position: absolute;
+            opacity: 0;
+            cursor: pointer;
+            height: 0;
+            width: 0;
+        }
+        .checkmark {
+            position: relative;
+            display: inline-block;
+            height: 25px;
+            width: 25px;
+            background-color: #f5e9d9;
+            border: 2px solid #d4a76a;
+            border-radius: 50%;
+        }
+        .checkbox-container input:checked ~ .checkmark {
+            background-color: #d4a76a;
+        }
+        .checkmark:after {
+            content: "";
+            position: absolute;
+            display: none;
+        }
+        .checkbox-container input:checked ~ .checkmark:after {
+            display: block;
+        }
+        .checkbox-container .checkmark:after {
+            left: 9px;
+            top: 5px;
+            width: 5px;
+            height: 10px;
+            border: solid white;
+            border-width: 0 3px 3px 0;
+            transform: rotate(45deg);
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-style: italic;
+            color: #5c3a21;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <div class="header">
+            <h1>🍲 Меню Бабушки</h1>
+            <p>Всё с любовью и по семейным рецептам</p>
+        </div>
+
+        <div class="menu-category">
+            <h2 class="category-title">Горячие блюда</h2>
+            <div class="menu-item">
+                <span class="item-name">Картошка с луком</span>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="potato" name="potato">
+                    <span class="checkmark"></span>
+                </label>
+            </div>
+            <div class="menu-item">
+                <span class="item-name">Оладушки</span>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="pancakes" name="pancakes">
+                    <span class="checkmark"></span>
+                </label>
+            </div>
+        </div>
+
+        <div class="menu-category">
+            <h2 class="category-title">Овощи</h2>
+            <div class="menu-item">
+                <span class="item-name">Помидоры</span>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="tomatoes" name="tomatoes">
+                    <span class="checkmark"></span>
+                </label>
+            </div>
+            <div class="menu-item">
+                <span class="item-name">Огурцы</span>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="cucumbers" name="cucumbers">
+                    <span class="checkmark"></span>
+                </label>
+            </div>
+        </div>
+
+        <div class="menu-category">
+            <h2 class="category-title">Выпечка</h2>
+            <div class="menu-item">
+                <span class="item-name">Хлеб</span>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="bread" name="bread">
+                    <span class="checkmark"></span>
+                </label>
+            </div>
+            <div class="menu-item">
+                <span class="item-name">Печеньки</span>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="cookies" name="cookies">
+                    <span class="checkmark"></span>
+                </label>
+            </div>
+            <div class="menu-item">
+                <span class="item-name">Пряники</span>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="gingerbread" name="gingerbread">
+                    <span class="checkmark"></span>
+                </label>
+            </div>
+        </div>
+
+        <div class="menu-category">
+            <h2 class="category-title">Напитки</h2>
+            <div class="menu-item">
+                <span class="item-name">Чай</span>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="tea" name="tea">
+                    <span class="checkmark"></span>
+                </label>
+            </div>
+            <div class="menu-item">
+                <span class="item-name">Аскорбинка</span>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="ascorbic" name="ascorbic">
+                    <span class="checkmark"></span>
+                </label>
+            </div>
+            <div class="menu-item">
+                <span class="item-name">Газировка</span>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="soda" name="soda">
+                    <span class="checkmark"></span>
+                </label>
+            </div>
+            <div class="menu-item">
+                <span class="item-name">Вода</span>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="water" name="water">
+                    <span class="checkmark"></span>
+                </label>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Выбери, что хочешь попробовать, и Бабушка приготовит!</p>
+        </div>
+    </div>
+
+    <script>
+        // Сохранение выбора в localStorage
+        document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+            // Загружаем сохранённое состояние
+            const savedState = localStorage.getItem(checkbox.id);
+            if (savedState === 'true') {
+                checkbox.checked = true;
+            }
+
+            // Сохраняем состояние при изменении
+            checkbox.addEventListener('change', function() {
+                localStorage.setItem(this.id, this.checked);
+            });
+        });
+
+        // Кнопка для очистки выбора
+        const clearButton = document.createElement('button');
+        clearButton.textContent = 'Очистить выбор';
+        clearButton.style.display = 'block';
+        clearButton.style.margin = '20px auto';
+        clearButton.style.padding = '8px 15px';
+        clearButton.style.backgroundColor = '#d4a76a';
+        clearButton.style.color = 'white';
+        clearButton.style.border = 'none';
+        clearButton.style.borderRadius = '4px';
+        clearButton.style.cursor = 'pointer';
+        
+        clearButton.addEventListener('click', function() {
+            document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+                checkbox.checked = false;
+                localStorage.setItem(checkbox.id, false);
+            });
+        });
+
+        document.querySelector('.menu-container').appendChild(clearButton);
+
+        // Кнопка для показа выбранных блюд
+        const showSelectedButton = document.createElement('button');
+        showSelectedButton.textContent = 'Что я выбрал(а)';
+        showSelectedButton.style.display = 'block';
+        showSelectedButton.style.margin = '10px auto';
+        showSelectedButton.style.padding = '8px 15px';
+        showSelectedButton.style.backgroundColor = '#a78b6a';
+        showSelectedButton.style.color = 'white';
+        showSelectedButton.style.border = 'none';
+        showSelectedButton.style.borderRadius = '4px';
+        showSelectedButton.style.cursor = 'pointer';
+        
+        showSelectedButton.addEventListener('click', function() {
+            const selectedItems = [];
+            document.querySelectorAll('input[type="checkbox"]:checked').forEach(checkbox => {
+                selectedItems.push(checkbox.parentElement.parentElement.querySelector('.item-name').textContent);
+            });
+            
+            if (selectedItems.length > 0) {
+                alert('Вы выбрали:\n- ' + selectedItems.join('\n- '));
+            } else {
+                alert('Вы пока ничего не выбрали');
+            }
+        });
+
+        document.querySelector('.menu-container').appendChild(showSelectedButton);
+    </script>
+</body>
+</html>
